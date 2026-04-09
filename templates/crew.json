@@ -1,0 +1,20 @@
+[
+    {
+        "first_name": "Иван",
+        "last_name": "Петров",
+        "photo_url": "/static/img/photo_2025-10-29_17-01-32.jpg",
+        "specialties": ["пилот1", "инженер1", "адист1"]
+    },
+    {
+        "first_name": "Мария",
+        "last_name": "Иванова",
+        "photo_url": "/static/img/user_photo.jpg",
+        "specialties": ["пилот2", "инженер2", "адист2"]
+    },
+    {
+        "first_name": "Алексей",
+        "last_name": "Сидоров",
+        "photo_url": "/static/img/user_photo12345.jpg",
+        "specialties": ["пилот3", "инженер3", "адист3"]
+    }
+]

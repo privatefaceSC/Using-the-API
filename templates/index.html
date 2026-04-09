@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>список работ</h1>
+{% for item in jobs %}
+<div class="col-md6 border rounded">
+    <h2>{{item.job}}</h2>
+    <div>
+        Руководитель - {{item.user.name}} {{item.user.surname}}
+    </div>
+    <div>
+        Часов работы - {{item.work_size}}
+    </div>
+    <div>
+        Участники - {{item.collaborators}}
+    </div>
+    <div>
+        Категория - {{ item.categories | map(attribute='name') | join(', ') }}
+
+
+    </div>
+    {% if current_user.is_authenticated and current_user.id == item.user_id %}
+    <div>
+        <a href="/departments/{{ item.id }}" class="btn btn-warning">
+
+        </a>
+        <a href="/departments_delete/{{ item.id }}" class="btn btn-danger">
+        </a>
+    </div>
+    {% endif %}
+</div>
+{% endfor %}
+{% endblock %}
